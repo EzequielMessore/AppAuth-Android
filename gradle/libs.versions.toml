@@ -8,7 +8,7 @@ versionName = "1.0.8"
 # Androidx
 annotationVersion = "1.9.1"
 appcompatVersion = "1.7.1"
-browserVersion = "1.9.0"
+browserVersion = "1.10.0"
 
 # Ktor
 ktorVersion = "3.3.1"
