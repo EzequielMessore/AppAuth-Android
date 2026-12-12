@@ -49,7 +49,7 @@ koin-logger-slf4j = { module = "io.insert-koin:koin-logger-slf4j" }
 kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinSerializationJson" }
 
 # Material
-material = { module = "com.google.android.material:material", version = "1.13.0" }
+material = { module = "com.google.android.material:material", version = "1.14.0" }
 
 # Gradle
 gradle = { module = "com.android.tools.build:gradle", version.ref = "gradle" }
